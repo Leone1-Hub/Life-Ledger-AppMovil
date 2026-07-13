@@ -54,23 +54,6 @@ backend/src/repositories/Persistencia JSON
 backend/src/validators/  Esquemas Zod
 ```
 
-## Configuracion de la API
-
-La URL del backend se centraliza en `src/config/env.js` y se lee desde `.env`:
-
-```env
-EXPO_PUBLIC_API_URL=http://192.168.18.27:4000/api
-EXPO_PUBLIC_API_TIMEOUT_MS=15000
-```
-
-Para Expo Go en un celular fisico, no uses `localhost` ni `127.0.0.1`. La computadora y el celular deben estar en la misma red Wi-Fi. Si cambia la red, actualiza la IP con la IPv4 local de la computadora.
-
-En Windows puedes ver la IP con:
-
-```bash
-ipconfig
-```
-
 ## Instalacion y ejecucion
 
 ### Backend
@@ -79,18 +62,6 @@ ipconfig
 cd backend
 npm install
 npm run dev
-```
-
-Al iniciar, el backend imprime una URL `Network`, por ejemplo:
-
-```text
-http://192.168.18.27:4000/api
-```
-
-Verificacion rapida:
-
-```bash
-curl http://192.168.18.27:4000/api/health
 ```
 
 ### Frontend
@@ -173,17 +144,3 @@ Las capturas finales deben tomarse desde el celular con Expo Go durante la demo 
 | Notificaciones no aparecen | Conceder permiso de notificaciones en el celular y probar desde `Profile`. |
 | Camara/galeria no abre | Conceder permisos desde ajustes del telefono o reinstalar permisos de Expo Go. |
 | Teclado tapa campos | Usar las pantallas con `KeyboardAwareScreen` o ScrollView con `keyboardShouldPersistTaps`. |
-
-## Integrantes y repositorio
-
-- Integrantes: completar con los nombres del equipo.
-- GitHub: completar con el enlace final del repositorio.
-
-## Checklist de rubrica
-
-- Arquitectura y estructura: modularidad con `screens`, `components`, `src/api`, `src/services`, `src/hooks`, `src/config`, `src/utils` y backend por capas.
-- Integracion backend: API REST real, JWT, hash de contrasenas, refresh token, endpoints de auth, finanzas, eventos, reportes e insights.
-- Funcionalidades nativas: camara/galeria para perfil y comprobantes, notificaciones locales para eventos.
-- UI/UX: formularios con soporte de teclado, estados de carga/error, perfil, calendario, dashboard financiero y confirmaciones.
-- Innovacion: resumen financiero, USD/PEN, salud financiera, cache offline, recordatorios y foto de perfil.
-- Documentacion: este README, docs de API, arquitectura, guia de demo y checklist.
