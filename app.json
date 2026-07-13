@@ -1,0 +1,74 @@
+{
+  "expo": {
+    "name": "life-ledger",
+    "slug": "life-ledger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Life Ledger necesita acceso a la cámara para fotografiar comprobantes.",
+        "NSPhotoLibraryUsageDescription": "Life Ledger necesita acceso a tus fotos para actualizar tu foto de perfil.",
+        "NSLocationWhenInUseUsageDescription": "Life Ledger necesita tu ubicación para asociarla a tus eventos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "softwareKeyboardLayoutMode": "resize",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "POST_NOTIFICATIONS",
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Life Ledger necesita tu ubicación para asociarla a tus eventos."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Life Ledger necesita acceso a la cámara para fotografiar comprobantes."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Life Ledger necesita acceso a la cámara para actualizar tu foto de perfil.",
+          "photosPermission": "Life Ledger necesita acceso a tus fotos para actualizar tu foto de perfil."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#2F80ED",
+          "defaultChannel": "life-ledger-reminders"
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
