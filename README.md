@@ -73,8 +73,6 @@ npx expo-doctor
 npx expo start --clear
 ```
 
-Escanea el QR con Expo Go desde el celular. Si la API no responde desde el celular, revisa que ambos dispositivos esten en la misma red y que `.env` tenga la IP correcta.
-
 ## Permisos usados
 
 - Camara: foto de perfil y comprobantes.
@@ -117,30 +115,3 @@ Apellido: Life Ledger
 Email: demo@lifeledger.test
 Password: Demo123!
 ```
-
-## Guion de demostracion de 3 a 5 minutos
-
-1. Iniciar backend con `npm run dev` y mostrar la URL `Network`.
-2. Iniciar frontend con `npx expo start --clear` y abrir con Expo Go.
-3. Registrar o iniciar sesion y mostrar el saludo personalizado con nombre.
-4. Ir a `Profile`, tomar o elegir foto de perfil, y enviar notificacion de prueba.
-5. Crear un gasto en USD, adjuntar comprobante con camara y guardar.
-6. Crear un ingreso y revisar el resumen financiero.
-7. Crear un evento futuro, activar recordatorio local y guardar.
-8. Ver el evento en calendario y eliminarlo para cancelar su recordatorio.
-9. Mostrar manejo de errores: API apagada o IP incorrecta muestra mensajes claros/cache.
-10. Cerrar con explicacion tecnica: JWT en SecureStore, API REST, Expo SDK 54 y modulos compatibles con Expo Go.
-
-## Capturas
-
-Las capturas finales deben tomarse desde el celular con Expo Go durante la demo y guardarse en `docs/screenshots/` si se desea incluirlas en la entrega.
-
-## Problemas comunes
-
-| Problema | Solucion |
-|---|---|
-| Expo Go no conecta con API | Cambiar `EXPO_PUBLIC_API_URL` a la IP LAN real de la computadora. |
-| El QR abre pero login falla | Verificar que el backend este corriendo y que el firewall permita el puerto 4000. |
-| Notificaciones no aparecen | Conceder permiso de notificaciones en el celular y probar desde `Profile`. |
-| Camara/galeria no abre | Conceder permisos desde ajustes del telefono o reinstalar permisos de Expo Go. |
-| Teclado tapa campos | Usar las pantallas con `KeyboardAwareScreen` o ScrollView con `keyboardShouldPersistTaps`. |
